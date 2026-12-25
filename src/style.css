@@ -375,46 +375,6 @@ body {
   margin-bottom: 14px;
 }
 
-/* ---- api key ---- */
-
-.apikey-section {
-  padding: 14px;
-  background: white;
-  border: 1px solid #e5e5e5;
-  border-radius: 10px;
-}
-
-.apikey-section label {
-  display: block;
-  font-size: 12px;
-  font-weight: 500;
-  color: #444;
-  margin-bottom: 7px;
-}
-
-.apikey-section input {
-  width: 100%;
-  border: 1px solid #ddd;
-  border-radius: 6px;
-  padding: 9px 12px;
-  font-size: 13px;
-  font-family: 'Inter', sans-serif;
-  outline: none;
-  background: #fafafa;
-}
-
-.apikey-section input:focus {
-  border-color: #1a7a52;
-  background: white;
-}
-
-.apikey-section small {
-  display: block;
-  margin-top: 6px;
-  font-size: 11px;
-  color: #aaa;
-}
-
 /* ---- history section ---- */
 
 .history-section {

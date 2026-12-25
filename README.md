@@ -2,9 +2,9 @@
 
 Pinnacle Labs AI Internship 2026 — Project 2
 
-This is a small, client-side translator built with plain HTML, CSS, and JavaScript. It uses the Anthropic Claude API to translate text between 35+ languages and aims to keep translations natural and context-aware.
+This is a small, client-side translator built with plain HTML, CSS, and JavaScript. It translates text between 35+ languages through free public translation APIs (MyMemory, with Google Translate's free endpoint as an automatic fallback) — no API key, no backend, everything happens in the browser.
 
-**Live demo:** https://the-sparsh-shukla.github.io/ai_translator/ — paste your own Anthropic API key into the app (it is stored only in your browser's `localStorage`).
+**Live demo:** https://the-sparsh-shukla.github.io/ai_translator/ — free to use, no API key or sign-up needed.
 
 ---
 
@@ -25,7 +25,7 @@ This is a small, client-side translator built with plain HTML, CSS, and JavaScri
 ## Tech
 
 - HTML, CSS, JavaScript — no build step required
-- Anthropic Claude API for translation
+- MyMemory API for translation (free, no key), Google Translate endpoint as fallback
 - Browser Web Speech API for TTS
 - Google Fonts (Inter)
 
@@ -51,13 +51,13 @@ python -m http.server 3000
 
 ---
 
-## API key
+## No API key needed
 
-Get an API key from https://console.anthropic.com and paste it into the API key field at the bottom of the app. The key is stored in `localStorage` so you won't need to re-enter it on the same machine.
+Translation uses the free MyMemory API directly from the browser, with the Google Translate web endpoint as an automatic fallback if MyMemory fails or its quota finishes. Auto Detect uses each service's own language detection, and long texts are split into smaller requests automatically.
 
-This project is fully client-side — there is no backend that stores your key.
+Free-tier notes: MyMemory allows only a limited daily quota for anonymous use, and the Google endpoint is unofficial, so it can occasionally rate-limit. If both services fail, the app shows an error message instead of hanging.
 
----
+This project is fully client-side — there is no backend.
 
 ## File structure
 
@@ -84,8 +84,8 @@ ai_translator/
 
 ## Notes / What I learned
 
-- Using the Claude API for focused translation tasks
-- Designing prompts to avoid extra commentary in translations
+- Calling free translation APIs directly from the browser (CORS-friendly endpoints, chunking long text)
+- Building graceful fallbacks and error states when a free service is busy
 - Using the Web Speech API for in-browser TTS
 - Handling edge cases when swapping languages with auto-detect enabled
 
