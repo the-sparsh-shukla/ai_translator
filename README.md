@@ -4,6 +4,8 @@ Pinnacle Labs AI Internship 2026 — Project 2
 
 This is a small, client-side translator built with plain HTML, CSS, and JavaScript. It uses the Anthropic Claude API to translate text between 35+ languages and aims to keep translations natural and context-aware.
 
+**Live demo:** https://the-sparsh-shukla.github.io/ai_translator/ — paste your own Anthropic API key into the app (it is stored only in your browser's `localStorage`).
+
 ---
 
 ## Features
@@ -36,8 +38,8 @@ Open `index.html` in a browser — no server required.
 To clone the repo:
 
 ```bash
-git clone https://github.com/the-sparsh-shukla/ai-translator.git
-cd ai-translator
+git clone https://github.com/the-sparsh-shukla/ai_translator.git
+cd ai_translator
 # then open index.html in your browser
 ```
 
@@ -60,7 +62,7 @@ This project is fully client-side — there is no backend that stores your key.
 ## File structure
 
 ```
-ai-translator/
+ai_translator/
 ├── index.html      # main UI
 ├── src/
 │   ├── app.js      # logic: API calls, history, TTS, swap, etc.
